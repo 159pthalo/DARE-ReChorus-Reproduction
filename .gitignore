@@ -1,0 +1,30 @@
+# ===== 环境（体积巨大，绝不入库）=====
+code/.venv/
+code/scripts/.venv-data/
+.venv/
+venv/
+# ===== 数据与权重（可由脚本重建，见 README）=====
+code/data/
+code/model/
+code/log/
+*.pkl
+*.pt
+*.pth
+*.ckpt
+# ===== 原始语料、安装包与运行日志 =====
+code/scripts/ml-1m/
+code/scripts/ml-1m.zip
+code/scripts/wheels/
+code/scripts/mind/
+code/scripts/*.log
+# ===== 系统与缓存 =====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+# ===== 提交材料（报告、课程要求、论文原文）随作业压缩包提交，不入仓库 =====
+docs/
+report/
+requirements.txt
