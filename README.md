@@ -127,7 +127,6 @@ python analysis/plot_final_figures.py
 | `code/rigorous_results.csv` | 94 组主实验原始记录（含 AUC、LogLoss、参数量、耗时） |
 | `code/extra_baselines_results.csv` | 40 组内置基线对照 |
 
-实验报告（Word/PDF）、课程要求与论文原文属于提交材料，随作业压缩包提交，不在仓库内。
 
 ---
 
@@ -145,5 +144,4 @@ python analysis/plot_final_figures.py
 - Feng et al. *Long-Sequence Recommendation Models Need Decoupled Embeddings.* ICLR 2025.
 - Shi et al. *ReChorus: A PyTorch Framework for Recommender Systems.* (ReChorus 2.0)
 - MovieLens-1M (GroupLens)；MIND (Microsoft News Dataset)
-- 课程大作业要求与 DARE 原文随作业压缩包提交，不在仓库内
 
