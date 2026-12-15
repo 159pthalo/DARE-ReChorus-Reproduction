@@ -147,8 +147,3 @@ python analysis/plot_final_figures.py
 - MovieLens-1M (GroupLens)；MIND (Microsoft News Dataset)
 - 课程大作业要求与 DARE 原文随作业压缩包提交，不在仓库内
 
----
-
-## 10. 提交说明
-
-打包提交时命名为 `期末作业-小组编号(1)-陈荔杉-梁勍.zip`，内含最终版实验报告 PDF 与整个 `code/` 目录（`.venv`、`data/`、`model/` 不入包，可按第 4、5 节重建）。
