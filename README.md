@@ -1,7 +1,5 @@
 # 长序列推荐解耦嵌入（DARE, ICLR 2025）复现与改进 —— ReChorus 2.0
 
-**课程**：机器学习（理论课）课程大作业　**组员**：陈荔杉 24334014、梁勍 24334078
-
 **复现对象**：*Long-Sequence Recommendation Models Need Decoupled Embeddings*（Feng et al., ICLR 2025）
 **框架与数据**：ReChorus 2.0，官方 CTR 长序列基准 `ML_1MCTR`（6040 用户 / 3706 物品 / 序列长 101）与 `MINDCTR`
 **实验规模**：主实验 94 组（ML_1MCTR 51 + MINDCTR 43）+ 内置基线对照 40 组 = **134 次 GPU 训练**。
